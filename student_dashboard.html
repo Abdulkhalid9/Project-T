@@ -1,0 +1,461 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Student Dashboard - Techtutorin</title>
+    <link href="https://cdn.jsdelivr.net/npm/tailwindcss@2.2.19/dist/tailwind.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@fortawesome/fontawesome-free@6.0.0/css/all.min.css">
+    <link rel="stylesheet" href="css/style.css">
+</head>
+
+<body class="bg-gray-50">
+    <!-- Student Dashboard -->
+    <div id="student-dashboard-page" class="active-page">
+        <div class="min-h-screen bg-gray-100">
+            <div class="flex">
+                <!-- Sidebar -->
+                <div class="w-64 bg-blue-800 text-white min-h-screen">
+                    <div class="p-4">
+                        <div class="flex items-center justify-between">
+                            <span class="font-bold text-xl">Student Panel</span>
+                            <button class="md:hidden text-white focus:outline-none">
+                                <i class="fas fa-bars"></i>
+                            </button>
+                        </div>
+                        <div class="mt-8 flex flex-col space-y-1">
+                            <a href="#student-dashboard" class="flex items-center py-2 px-4 bg-blue-900 rounded">
+                                <i class="fas fa-tachometer-alt mr-3"></i>
+                                <span>Dashboard</span>
+                            </a>
+                            <a href="#student-questions" class="flex items-center py-2 px-4 hover:bg-blue-700 rounded">
+                                <i class="fas fa-question-circle mr-3"></i>
+                                <span>My Questions</span>
+                            </a>
+                            <a href="#student-ask" class="flex items-center py-2 px-4 hover:bg-blue-700 rounded">
+                                <i class="fas fa-plus-circle mr-3"></i>
+                                <span>Ask Question</span>
+                            </a>
+                            <a href="#student-materials" class="flex items-center py-2 px-4 hover:bg-blue-700 rounded">
+                                <i class="fas fa-book mr-3"></i>
+                                <span>Study Materials</span>
+                            </a>
+                            <a href="#student-progress" class="flex items-center py-2 px-4 hover:bg-blue-700 rounded">
+                                <i class="fas fa-chart-line mr-3"></i>
+                                <span>My Progress</span>
+                            </a>
+                            <a href="#student-profile" class="flex items-center py-2 px-4 hover:bg-blue-700 rounded">
+                                <i class="fas fa-user mr-3"></i>
+                                <span>Profile</span>
+                            </a>
+                            <a href="index.html" class="flex items-center py-2 px-4 hover:bg-blue-700 rounded mt-8">
+                                <i class="fas fa-sign-out-alt mr-3"></i>
+                                <span>Logout</span>
+                            </a>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Main Content -->
+                <div class="flex-1 overflow-auto">
+                    <div class="bg-white shadow">
+                        <div class="px-4 py-6 sm:px-6 lg:px-8 flex justify-between items-center">
+                            <h1 class="text-2xl font-semibold text-gray-900">Student Dashboard</h1>
+                            <div class="flex items-center">
+                                <div class="relative">
+                                    <button class="flex items-center text-gray-500 mr-4">
+                                        <i class="fas fa-bell text-xl"></i>
+                                        <span
+                                            class="absolute -top-1 -right-1 bg-red-500 text-white rounded-full text-xs w-4 h-4 flex items-center justify-center">2</span>
+                                    </button>
+                                </div>
+                                <div class="flex items-center">
+                                    <img src="https://via.placeholder.com/40" alt="Profile"
+                                        class="h-8 w-8 rounded-full mr-2">
+                                    <span class="text-gray-900">Michael Smith</span>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="py-6">
+                        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+                            <!-- Overview Cards -->
+                            <div class="grid grid-cols-1 gap-5 sm:grid-cols-2 lg:grid-cols-4">
+                                <div class="bg-white overflow-hidden shadow rounded-lg">
+                                    <div class="p-5">
+                                        <div class="flex items-center">
+                                            <div class="flex-shrink-0 bg-blue-500 rounded-md p-3">
+                                                <i class="fas fa-question-circle text-white text-xl"></i>
+                                            </div>
+                                            <div class="ml-5 w-0 flex-1">
+                                                <dl>
+                                                    <dt class="text-sm font-medium text-gray-500 truncate">
+                                                        Questions Asked
+                                                    </dt>
+                                                    <dd>
+                                                        <div class="text-lg font-medium text-gray-900">
+                                                            23
+                                                        </div>
+                                                    </dd>
+                                                </dl>
+                                            </div>
+                                        </div>
+                                    </div>
+                                    <div class="bg-gray-50 px-5 py-3">
+                                        <div class="text-sm">
+                                            <a href="#" class="font-medium text-blue-600 hover:text-blue-500">
+                                                View all
+                                            </a>
+                                        </div>
+                                    </div>
+                                </div>
+
+                                <div class="bg-white overflow-hidden shadow rounded-lg">
+                                    <div class="p-5">
+                                        <div class="flex items-center">
+                                            <div class="flex-shrink-0 bg-green-500 rounded-md p-3">
+                                                <i class="fas fa-check-circle text-white text-xl"></i>
+                                            </div>
+                                            <div class="ml-5 w-0 flex-1">
+                                                <dl>
+                                                    <dt class="text-sm font-medium text-gray-500 truncate">
+                                                        Answered Questions
+                                                    </dt>
+                                                    <dd>
+                                                        <div class="text-lg font-medium text-gray-900">
+                                                            21
+                                                        </div>
+                                                    </dd>
+                                                </dl>
+                                            </div>
+                                        </div>
+                                    </div>
+                                    <div class="bg-gray-50 px-5 py-3">
+                                        <div class="text-sm">
+                                            <a href="#" class="font-medium text-blue-600 hover:text-blue-500">
+                                                View all
+                                            </a>
+                                        </div>
+                                    </div>
+                                </div>
+
+                                <div class="bg-white overflow-hidden shadow rounded-lg">
+                                    <div class="p-5">
+                                        <div class="flex items-center">
+                                            <div class="flex-shrink-0 bg-yellow-500 rounded-md p-3">
+                                                <i class="fas fa-clock text-white text-xl"></i>
+                                            </div>
+                                            <div class="ml-5 w-0 flex-1">
+                                                <dl>
+                                                    <dt class="text-sm font-medium text-gray-500 truncate">
+                                                        Pending Questions
+                                                    </dt>
+                                                    <dd>
+                                                        <div class="text-lg font-medium text-gray-900">
+                                                            2
+                                                        </div>
+                                                    </dd>
+                                                </dl>
+                                            </div>
+                                        </div>
+                                    </div>
+                                    <div class="bg-gray-50 px-5 py-3">
+                                        <div class="text-sm">
+                                            <a href="#" class="font-medium text-blue-600 hover:text-blue-500">
+                                                View all
+                                            </a>
+                                        </div>
+                                    </div>
+                                </div>
+
+                                <div class="bg-white overflow-hidden shadow rounded-lg">
+                                    <div class="p-5">
+                                        <div class="flex items-center">
+                                            <div class="flex-shrink-0 bg-red-500 rounded-md p-3">
+                                                <i class="fas fa-file-pdf text-white text-xl"></i>
+                                            </div>
+                                            <div class="ml-5 w-0 flex-1">
+                                                <dl>
+                                                    <dt class="text-sm font-medium text-gray-500 truncate">
+                                                        Saved Materials
+                                                    </dt>
+                                                    <dd>
+                                                        <div class="text-lg font-medium text-gray-900">
+                                                            15
+                                                        </div>
+                                                    </dd>
+                                                </dl>
+                                            </div>
+                                        </div>
+                                    </div>
+                                    <div class="bg-gray-50 px-5 py-3">
+                                        <div class="text-sm">
+                                            <a href="#" class="font-medium text-blue-600 hover:text-blue-500">
+                                                View all
+                                            </a>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+
+                            <!-- Ask Question Form -->
+                            <div class="mt-8">
+                                <div class="bg-white shadow sm:rounded-lg">
+                                    <div class="px-4 py-5 sm:p-6">
+                                        <h3 class="text-lg leading-6 font-medium text-gray-900">
+                                            Ask a New Question
+                                        </h3>
+                                        <div class="mt-2 max-w-xl text-sm text-gray-500">
+                                            <p>
+                                                Get help from our expert tutors by submitting your question below.
+                                            </p>
+                                        </div>
+                                        <form class="mt-5">
+                                            <div>
+                                                <label for="question-title"
+                                                    class="block text-sm font-medium text-gray-700">Question
+                                                    Title</label>
+                                                <input type="text" name="question-title" id="question-title"
+                                                    class="mt-1 block w-full shadow-sm focus:ring-indigo-500 focus:border-indigo-500 sm:text-sm border-gray-300 rounded-md"
+                                                    placeholder="e.g., How to solve this differential equation?">
+                                            </div>
+                                            <div class="mt-3">
+                                                <label for="question-subject"
+                                                    class="block text-sm font-medium text-gray-700">Subject</label>
+                                                <select id="question-subject" name="question-subject"
+                                                    class="mt-1 block w-full py-2 px-3 border border-gray-300 bg-white rounded-md shadow-sm focus:outline-none focus:ring-indigo-500 focus:border-indigo-500 sm:text-sm">
+                                                    <option>Mathematics</option>
+                                                    <option>Physics</option>
+                                                    <option>Electronics</option>
+                                                    <option>Programming</option>
+                                                    <option>Other</option>
+                                                </select>
+                                            </div>
+                                            <div class="mt-3">
+                                                <label for="question-details"
+                                                    class="block text-sm font-medium text-gray-700">Question
+                                                    Details</label>
+                                                <textarea id="question-details" name="question-details" rows="4"
+                                                    class="mt-1 block w-full shadow-sm focus:ring-indigo-500 focus:border-indigo-500 sm:text-sm border-gray-300 rounded-md"
+                                                    placeholder="Describe your question in detail..."></textarea>
+                                            </div>
+                                            <div class="mt-3">
+                                                <label
+                                                    class="block text-sm font-medium text-gray-700">Attachments</label>
+                                                <div
+                                                    class="mt-1 flex justify-center px-6 pt-5 pb-6 border-2 border-gray-300 border-dashed rounded-md">
+                                                    <div class="space-y-1 text-center">
+                                                        <i
+                                                            class="fas fa-cloud-upload-alt mx-auto text-gray-400 text-2xl"></i>
+                                                        <div class="flex text-sm text-gray-600">
+                                                            <label for="student-file-upload"
+                                                                class="relative cursor-pointer bg-white rounded-md font-medium text-indigo-600 hover:text-indigo-500 focus-within:outline-none focus-within:ring-2 focus-within:ring-offset-2 focus-within:ring-indigo-500">
+                                                                <span>Upload files</span>
+                                                                <input id="student-file-upload"
+                                                                    name="student-file-upload" type="file"
+                                                                    class="sr-only">
+                                                            </label>
+                                                            <p class="pl-1">or drag and drop</p>
+                                                        </div>
+                                                        <p class="text-xs text-gray-500">
+                                                            PNG, JPG, PDF up to 10MB
+                                                        </p>
+                                                    </div>
+                                                </div>
+                                            </div>
+                                            <div class="mt-4">
+                                                <button type="button"
+                                                    class="inline-flex items-center px-4 py-2 border border-transparent shadow-sm text-sm font-medium rounded-md text-white bg-blue-600 hover:bg-blue-700 focus:outline-none focus:ring-2 focus:ring-offset-2 focus:ring-blue-500">
+                                                    <i class="fas fa-paper-plane mr-2"></i>
+                                                    Submit Question
+                                                </button>
+                                            </div>
+                                        </form>
+                                    </div>
+                                </div>
+                            </div>
+
+                            <!-- Recent Answers -->
+                            <div class="mt-8">
+                                <div class="flex justify-between items-center mb-4">
+                                    <h2 class="text-xl font-semibold text-gray-900">Recent Answers</h2>
+                                    <button class="text-blue-600 hover:text-blue-500 text-sm font-medium">
+                                        View All Answers
+                                    </button>
+                                </div>
+                                <div class="bg-white shadow overflow-hidden sm:rounded-lg">
+                                    <div class="px-4 py-5 sm:p-6">
+                                        <div class="border-b border-gray-200 pb-5">
+                                            <div class="flex justify-between items-start">
+                                                <div>
+                                                    <h3 class="text-lg leading-6 font-medium text-gray-900">
+                                                        How to solve this differential equation: dy/dx + 2y =
+                                                        x^2e^(-2x)?
+                                                    </h3>
+                                                    <p class="mt-1 text-sm text-gray-500">
+                                                        Asked 2 days ago
+                                                    </p>
+                                                </div>
+                                                <span
+                                                    class="px-2 inline-flex text-xs leading-5 font-semibold rounded-full bg-green-100 text-green-800">
+                                                    Answered
+                                                </span>
+                                            </div>
+                                            <div class="mt-4 flex items-center">
+                                                <div class="flex-shrink-0">
+                                                    <img class="h-10 w-10 rounded-full"
+                                                        src="https://via.placeholder.com/150" alt="">
+                                                </div>
+                                                <div class="ml-3">
+                                                    <div class="text-sm font-medium text-gray-900">
+                                                        Dr. Jane Cooper
+                                                    </div>
+                                                    <div class="text-sm text-gray-500">
+                                                        Answered 1 day ago
+                                                    </div>
+                                                </div>
+                                            </div>
+                                            <div class="mt-4 bg-gray-50 p-4 rounded-md">
+                                                <p class="text-sm text-gray-700">
+                                                    To solve the differential equation dy/dx + 2y = x^2e^(-2x), we'll
+                                                    use the integrating factor method.
+                                                </p>
+                                                <p class="mt-2 text-sm text-gray-700">
+                                                    Step 1: Identify the standard form. This equation is already in the
+                                                    standard form dy/dx + P(x)y = Q(x), where P(x) = 2 and Q(x) =
+                                                    x^2e^(-2x).
+                                                </p>
+                                                <p class="mt-2 text-sm text-gray-700">
+                                                    Step 2: Find the integrating factor μ(x) = e^(∫P(x)dx) = e^(∫2dx) =
+                                                    e^(2x).
+                                                </p>
+                                                <div class="mt-2">
+                                                    <p class="text-sm text-gray-700">
+                                                        Step 3: Multiply both sides by the integrating factor:
+                                                    </p>
+                                                    <p class="text-sm text-gray-700">
+                                                        e^(2x) * (dy/dx + 2y) = e^(2x) * x^2e^(-2x)
+                                                        <br>
+                                                        e^(2x) * dy/dx + 2e^(2x) * y = x^2
+                                                    </p>
+                                                </div>
+                                                <div class="mt-2">
+                                                    <p class="text-sm text-gray-700">
+                                                        Step 4: Recognize that the left side equals d/dx(e^(2x) * y):
+                                                        <br>
+                                                        d/dx(e^(2x) * y) = x^2
+                                                    </p>
+                                                </div>
+                                                <div class="mt-2">
+                                                    <p class="text-sm text-gray-700">
+                                                        Step 5: Integrate both sides:
+                                                        <br>
+                                                        e^(2x) * y = ∫x^2 dx = x^3/3 + C
+                                                    </p>
+                                                </div>
+                                                <div class="mt-2">
+                                                    <p class="text-sm text-gray-700">
+                                                        Step 6: Solve for y:
+                                                        <br>
+                                                        y = e^(-2x) * (x^3/3 + C)
+                                                    </p>
+                                                </div>
+                                                <p class="mt-2 text-sm font-medium text-gray-700">
+                                                    Therefore, the general solution is y = (x^3/3 + C)e^(-2x), where C
+                                                    is the constant of integration.
+                                                </p>
+                                            </div>
+                                            <div class="mt-4 flex items-center space-x-4">
+                                                <button class="text-gray-400 hover:text-gray-500">
+                                                    <i class="fas fa-thumbs-up mr-1"></i> Helpful (5)
+                                                </button>
+                                                <button class="text-gray-400 hover:text-gray-500">
+                                                    <i class="fas fa-comment mr-1"></i> Comment
+                                                </button>
+                                                <button class="text-gray-400 hover:text-gray-500">
+                                                    <i class="fas fa-share mr-1"></i> Share
+                                                </button>
+                                            </div>
+                                        </div>
+
+                                        <div class="mt-5">
+                                            <div class="flex justify-between items-start">
+                                                <div>
+                                                    <h3 class="text-lg leading-6 font-medium text-gray-900">
+                                                        What is the time complexity of quicksort algorithm?
+                                                    </h3>
+                                                    <p class="mt-1 text-sm text-gray-500">
+                                                        Asked 3 days ago
+                                                    </p>
+                                                </div>
+                                                <span
+                                                    class="px-2 inline-flex text-xs leading-5 font-semibold rounded-full bg-green-100 text-green-800">
+                                                    Answered
+                                                </span>
+                                            </div>
+                                            <div class="mt-4 flex items-center">
+                                                <div class="flex-shrink-0">
+                                                    <img class="h-10 w-10 rounded-full"
+                                                        src="https://via.placeholder.com/150" alt="">
+                                                </div>
+                                                <div class="ml-3">
+                                                    <div class="text-sm font-medium text-gray-900">
+                                                        Robert Johnson
+                                                    </div>
+                                                    <div class="text-sm text-gray-500">
+                                                        Answered 2 days ago
+                                                    </div>
+                                                </div>
+                                            </div>
+                                            <div class="mt-4 bg-gray-50 p-4 rounded-md">
+                                                <p class="text-sm text-gray-700">
+                                                    The time complexity of the quicksort algorithm varies depending on
+                                                    the scenario:
+                                                </p>
+                                                <ul class="mt-2 list-disc list-inside text-sm text-gray-700 space-y-1">
+                                                    <li><strong>Best case:</strong> O(n log n) - This occurs when the
+                                                        pivot chosen divides the array into roughly equal halves each
+                                                        time.</li>
+                                                    <li><strong>Average case:</strong> O(n log n) - This is the expected
+                                                        performance in typical scenarios with random data.</li>
+                                                    <li><strong>Worst case:</strong> O(n²) - This happens when the pivot
+                                                        chosen is consistently the smallest or largest element,
+                                                        resulting in highly unbalanced partitions.</li>
+                                                </ul>
+                                                <p class="mt-2 text-sm text-gray-700">
+                                                    The space complexity is O(log n) for the recursive call stack in the
+                                                    best case, but can be O(n) in the worst case.
+                                                </p>
+                                                <p class="mt-2 text-sm text-gray-700">
+                                                    Despite the O(n²) worst-case scenario, quicksort is often faster in
+                                                    practice than other O(n log n) sorting algorithms like merge sort
+                                                    due to its cache efficiency and lower constant factors.
+                                                </p>
+                                            </div>
+                                            <div class="mt-4 flex items-center space-x-4">
+                                                <button class="text-gray-400 hover:text-gray-500">
+                                                    <i class="fas fa-thumbs-up mr-1"></i> Helpful (3)
+                                                </button>
+                                                <button class="text-gray-400 hover:text-gray-500">
+                                                    <i class="fas fa-comment mr-1"></i> Comment
+                                                </button>
+                                                <button class="text-gray-400 hover:text-gray-500">
+                                                    <i class="fas fa-share mr-1"></i> Share
+                                                </button>
+                                            </div>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+    <script src="js/script.js"></script>
+</body>
+
+</html>
